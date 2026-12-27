@@ -6,7 +6,7 @@
 
 Disk cleanup and system monitoring for Mac
 
-[Website](https://ultcore.pages.dev/?lang=en) &nbsp;·&nbsp; [Download 0.11.1](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.11.1.dmg) &nbsp;·&nbsp; [Version history](https://ultcore.pages.dev/versions?lang=en)
+[Website](https://ultcore.pages.dev/?lang=en) &nbsp;·&nbsp; [Download 0.12.0](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.12.0.dmg) &nbsp;·&nbsp; [Version history](https://ultcore.pages.dev/versions?lang=en)
 
 <a href="https://ultcore.pages.dev/?lang=en"><img src="assets/cover-en.jpg" alt="UltCore"></a>
 
@@ -59,10 +59,11 @@ CPU, memory, battery, network and disk, running processes, startup items, and th
 
 Also in UltCore:
 
+- **Ask your Mac.** Type a question in plain words, such as "why is my Mac slow", and get an answer with numbers. Works offline.
 - **History.** Deleted files go to the Trash first and can be put back where they were.
 - **Keep awake.** The Mac stays on during a download or while a chosen app is open.
 - **Keyboard lock.** Turns off typing for two minutes so you can wipe the keys.
-- **Menu bar.** CPU load next to the icon; memory, battery and free space in the menu.
+- **Menu bar.** CPU load next to the icon; memory, battery, free space and warnings in the menu.
 - **Five languages.** English, Russian, Ukrainian, German and Spanish.
 
 The screens here show sample data.
@@ -71,7 +72,7 @@ The screens here show sample data.
 
 You need a Mac with Apple silicon or an Intel processor running macOS 15 or later.
 
-1. Download [UltCore-0.11.1.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.11.1.dmg) and open the disk image.
+1. Download [UltCore-0.12.0.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.12.0.dmg) and open the disk image.
 2. Drag UltCore to the Applications folder and open it from there.
 3. If macOS blocks the app, go to System Settings → Privacy & Security and click Open Anyway. This is needed once: the build is not notarized by Apple.
 
