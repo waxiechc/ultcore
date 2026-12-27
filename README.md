@@ -6,7 +6,7 @@
 
 Disk cleanup and system monitoring for Mac
 
-[Website](https://ultcore.pages.dev/?lang=en) &nbsp;·&nbsp; [Download 0.12.0](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.12.0.dmg) &nbsp;·&nbsp; [Version history](https://ultcore.pages.dev/versions?lang=en)
+[Website](https://ultcore.pages.dev/?lang=en) &nbsp;·&nbsp; [Download 0.13.0](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.13.0.dmg) &nbsp;·&nbsp; [Version history](https://ultcore.pages.dev/versions?lang=en)
 
 <a href="https://ultcore.pages.dev/?lang=en"><img src="assets/cover-en.jpg" alt="UltCore"></a>
 
@@ -60,10 +60,11 @@ CPU, memory, battery, network and disk, running processes, startup items, and th
 Also in UltCore:
 
 - **Ask your Mac.** Type a question in plain words, such as "why is my Mac slow", and get an answer with numbers. Works offline.
-- **History.** Deleted files go to the Trash first and can be put back where they were.
+- **History.** Most deleted files go to the Trash first and can be put back. Package manager caches, local Time Machine snapshots and unusable simulators are erased right away; UltCore lists them separately before cleaning.
 - **Keep awake.** The Mac stays on during a download or while a chosen app is open.
 - **Keyboard lock.** Turns off typing for two minutes so you can wipe the keys.
-- **Menu bar.** CPU load next to the icon; memory, battery, free space and warnings in the menu.
+- **Scheduled cleanup.** Off by default. Moves caches and logs to the Trash weekly or monthly, and can notify you about low space.
+- **Your menu.** Reorder or hide sections. Drag and resize the cards in the menu bar panel, and choose the reading next to the icon.
 - **Five languages.** English, Russian, Ukrainian, German and Spanish.
 
 The screens here show sample data.
@@ -72,7 +73,7 @@ The screens here show sample data.
 
 You need a Mac with Apple silicon or an Intel processor running macOS 15 or later.
 
-1. Download [UltCore-0.12.0.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.12.0.dmg) and open the disk image.
+1. Download [UltCore-0.13.0.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.13.0.dmg) and open the disk image.
 2. Drag UltCore to the Applications folder and open it from there.
 3. If macOS blocks the app, go to System Settings → Privacy & Security and click Open Anyway. This is needed once: the build is not notarized by Apple.
 
