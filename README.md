@@ -6,7 +6,7 @@
 
 Disk cleanup and system monitoring for Mac
 
-[Website](https://ultcore.pages.dev/?lang=en) &nbsp;·&nbsp; [Download 0.11.0](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.11.0.dmg) &nbsp;·&nbsp; [Version history](https://ultcore.pages.dev/versions?lang=en)
+[Website](https://ultcore.pages.dev/?lang=en) &nbsp;·&nbsp; [Download 0.11.1](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.11.1.dmg) &nbsp;·&nbsp; [Version history](https://ultcore.pages.dev/versions?lang=en)
 
 <a href="https://ultcore.pages.dev/?lang=en"><img src="assets/cover-en.jpg" alt="UltCore"></a>
 
@@ -71,7 +71,7 @@ The screens here show sample data.
 
 You need a Mac with Apple silicon or an Intel processor running macOS 15 or later.
 
-1. Download [UltCore-0.11.0.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.11.0.dmg) and open the disk image.
+1. Download [UltCore-0.11.1.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.11.1.dmg) and open the disk image.
 2. Drag UltCore to the Applications folder and open it from there.
 3. If macOS blocks the app, go to System Settings → Privacy & Security and click Open Anyway. This is needed once: the build is not notarized by Apple.
 
