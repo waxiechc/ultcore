@@ -6,9 +6,9 @@
 
 Disk cleanup and system monitoring for Mac
 
-[Website](https://waxiechc.github.io/ultcore/?lang=en) &nbsp;·&nbsp; [Download 0.10.1](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.10.1.dmg) &nbsp;·&nbsp; [Version history](https://waxiechc.github.io/ultcore/versions.html?lang=en)
+[Website](https://ultcore.pages.dev/?lang=en) &nbsp;·&nbsp; [Download 0.10.2](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.10.2.dmg) &nbsp;·&nbsp; [Version history](https://ultcore.pages.dev/versions?lang=en)
 
-<a href="https://waxiechc.github.io/ultcore/?lang=en"><img src="assets/cover-en.jpg" alt="UltCore"></a>
+<a href="https://ultcore.pages.dev/?lang=en"><img src="assets/cover-en.jpg" alt="UltCore"></a>
 
 </div>
 
@@ -71,13 +71,13 @@ The screens here show sample data.
 
 You need a Mac with Apple silicon or an Intel processor running macOS 15 or later.
 
-1. Download [UltCore-0.10.1.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.10.1.dmg) and open the disk image.
+1. Download [UltCore-0.10.2.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.10.2.dmg) and open the disk image.
 2. Drag UltCore to the Applications folder and open it from there.
 3. If macOS blocks the app, go to System Settings → Privacy & Security and click Open Anyway. This is needed once: the build is not notarized by Apple.
 
 ## Your data
 
-UltCore checks files on the Mac itself. Once a day it asks GitHub about its own new version; you can turn this off. The Updates section asks the App Store, developers and Homebrew for app versions only when you open it. See the [Privacy](https://waxiechc.github.io/ultcore/privacy.html?lang=en) page for details.
+UltCore checks files on the Mac itself. Once a day it asks GitHub about its own new version; you can turn this off. The Updates section asks the App Store, developers and Homebrew for app versions only when you open it. See the [Privacy](https://ultcore.pages.dev/privacy?lang=en) page for details.
 
 ## Rights
 
