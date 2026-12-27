@@ -1,0 +1,83 @@
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-night.webp"><img src="assets/icon-day.webp" width="88" alt=""></picture>
+
+# UltCore
+
+Disk cleanup and system monitoring for Mac
+
+[Website](https://waxiechc.github.io/ultcore/?lang=en) &nbsp;·&nbsp; [Download 0.9.1](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.9.1.dmg) &nbsp;·&nbsp; [Version history](https://waxiechc.github.io/ultcore/versions.html?lang=en)
+
+<a href="https://waxiechc.github.io/ultcore/?lang=en"><img src="assets/cover-en.jpg" alt="UltCore"></a>
+
+</div>
+
+## Features
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/en/day-clean.webp"><img src="assets/en/night-clean.webp" alt="Cleanup"></picture>
+
+**Cleanup**
+
+App caches, logs, old installers, Xcode build files and iPhone backups. Every file is listed before cleaning, and any of them can be unchecked.
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/en/day-space.webp"><img src="assets/en/night-space.webp" alt="Disk"></picture>
+
+**Disk**
+
+A map of folders by size, files over 100 MB, duplicates, similar photos, and offloading of files already stored in iCloud.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/en/day-apps.webp"><img src="assets/en/night-apps.webp" alt="Apps"></picture>
+
+**Apps**
+
+Uninstall apps together with their caches and settings, find leftovers, and check for new versions in the App Store, Homebrew and with developers.
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/en/day-system.webp"><img src="assets/en/night-system.webp" alt="System"></picture>
+
+**System**
+
+CPU, memory, battery, network and disk, running processes, startup items, and the permissions granted to apps.
+
+</td>
+</tr>
+</table>
+
+Also in UltCore:
+
+- **History.** Deleted files go to the Trash first and can be put back where they were.
+- **Keep awake.** The Mac stays on during a download or while a chosen app is open.
+- **Keyboard lock.** Turns off typing for two minutes so you can wipe the keys.
+- **Menu bar.** CPU load next to the icon; memory, battery and free space in the menu.
+
+**The app itself is in Russian only for now.** The screens here are translated and show sample data.
+
+## Installation
+
+You need a Mac with Apple silicon or an Intel processor running macOS 15 or later.
+
+1. Download [UltCore-0.9.1.dmg](https://github.com/waxiechc/ultcore/releases/latest/download/UltCore-0.9.1.dmg) and open the disk image.
+2. Drag UltCore to the Applications folder and open it from there.
+3. If macOS blocks the app, go to System Settings → Privacy & Security and click Open Anyway. This is needed once: the build is not notarized by Apple.
+
+## Your data
+
+UltCore checks files on the Mac itself. Only the Updates section goes online, to ask the App Store, developers and Homebrew for app versions. See the [Privacy](https://waxiechc.github.io/ultcore/privacy.html?lang=en) page for details.
+
+## Rights
+
+© 2026 waxie. All rights reserved. The site's code, design, texts and images may not be copied or used in other projects without permission. See [LICENSE](LICENSE).
